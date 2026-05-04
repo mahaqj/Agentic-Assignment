@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+agentica3/
+
+# Database and large DB files
+db/
+chroma_db/
+*.sqlite
+*.sqlite3
+
+# Images and large media outputs
+images/
+raw_frames/
+audio_tracks/
+stock_footage/
+scene_backgrounds/
+
+# Output files
+outputs/
+output*/
+pdf_output.txt
+
+# Logs and caches
+*.log
+*.cache
+.pytest_cache/
+
+# Environment files
+.env
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

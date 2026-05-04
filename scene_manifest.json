@@ -1,0 +1,50 @@
+[
+    {
+        "scene_id": "Scene 1",
+        "heading": "INT. ROYAL PALACE - DAY",
+        "action": "The royal guard, JACK, stands at attention in front of the palace gates.",
+        "dialogue": [
+            {
+                "speaker": "Jack",
+                "line": "I will protect this city with my life."
+            },
+            {
+                "speaker": "Captain",
+                "line": "You have been chosen for this honor, Jack. Do not fail us."
+            }
+        ],
+        "visual_cues": "Jack stands tall, his armor gleaming in the sunlight."
+    },
+    {
+        "scene_id": "Scene 2",
+        "heading": "EXT. CITY STREETS - DAY",
+        "action": "Jack patrols the city streets, his eyes scanning the crowds for any signs of danger.",
+        "dialogue": [
+            {
+                "speaker": "Citizen",
+                "line": "Thank you, guard. We feel safer with you here."
+            },
+            {
+                "speaker": "Jack",
+                "line": "It is my duty to protect you. Do not worry, I will not let anything happen to you."
+            }
+        ],
+        "visual_cues": "Jack walks through the bustling streets, his presence commanding respect from the citizens."
+    },
+    {
+        "scene_id": "Scene 3",
+        "heading": "EXT. CITY GATES - NIGHT",
+        "action": "Jack stands at the city gates, facing off against a group of armed bandits.",
+        "dialogue": [
+            {
+                "speaker": "Bandit Leader",
+                "line": "You are no match for us, guard. Surrender now and we might let you live."
+            },
+            {
+                "speaker": "Jack",
+                "line": "I will never surrender. This city is under my protection, and I will defend it to the death."
+            }
+        ],
+        "visual_cues": "Jack draws his sword, ready to face the bandits in battle."
+    }
+]

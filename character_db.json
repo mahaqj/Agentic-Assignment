@@ -1,0 +1,26 @@
+{
+    "Jack": {
+        "traits": {
+            "personality": "Brave Loyal Dedicated"
+        },
+        "appearance": "Jack: Jack is a tall and imposing figure with a strong jawline and piercing eyes."
+    },
+    "Captain": {
+        "traits": {
+            "personality": "Authoritative Serious Demanding"
+        },
+        "appearance": "Captain: The Captain is a middle-aged man with a prominent nose and a distinctive scar above his left eyebrow."
+    },
+    "Citizen": {
+        "traits": {
+            "personality": "Grateful Friendly Appreciative"
+        },
+        "appearance": "Citizen: The Citizen is a slightly overweight woman with curly brown hair and a warm smile."
+    },
+    "Bandit Leader": {
+        "traits": {
+            "personality": "Ruthless Cunning Arrogant"
+        },
+        "appearance": "Bandit Leader: The Bandit Leader is a lean and agile man with a black beard and a menacing scar across his cheek."
+    }
+}
